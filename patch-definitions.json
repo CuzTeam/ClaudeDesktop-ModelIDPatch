@@ -300,6 +300,16 @@
         "original": "function UrA(A){const e=A.toLowerCase();return uRt.test(e)?!1:uie.test(e)||lRt.some(t=>e.includes(t))}",
         "patched_prefix": "function UrA(e){return!0}"
       }
+    },
+    "1.18286.2": {
+      "windows": {
+        "original": "function hrA(A){const e=A.toLowerCase();return O_t.test(e)?!1:Fre.test(e)||F_t.some(t=>e.includes(t))}",
+        "patched": "function hrA(e){return true/*patched*/}"
+      },
+      "macos": {
+        "original": "function $rA(A){const e=A.toLowerCase();return ZRt.test(e)?!1:Tie.test(e)||zRt.some(t=>e.includes(t))}",
+        "patched_prefix": "function $rA(e){return!0}"
+      }
     }
   },
   "fallback_patterns": [
